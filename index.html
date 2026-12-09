@@ -1,25 +1,26 @@
 <!DOCTYPE html>
-<html lang="ms">
+<html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Pestfly – Pakar Kalis Burung &amp; Kawalan Perosak Johor</title>
-<meta name="description" content="Pestfly (PG0575080-W) memasang jaring burung, pancang anti-burung dan menjalankan kawalan perosak untuk kilang, PKS dan rumah di seluruh Johor. Pemeriksaan tapak percuma.">
+<title>Pestfly – Bird Proofing &amp; Pest Control Specialist, Johor</title>
+<meta name="description" content="Pestfly (PG0575080-W) installs bird netting and anti-bird spikes and provides pest control for factories, SMEs and homes across Johor. Free site inspection.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#07173d">
-<meta property="og:title" content="Pestfly – Pakar Kalis Burung Johor">
-<meta property="og:description" content="Jaring burung, pancang anti-burung dan kawalan perosak di seluruh Johor. Pemeriksaan tapak percuma.">
+<meta property="og:title" content="Pestfly – Bird Proofing Specialist, Johor">
+<meta property="og:description" content="Bird netting, anti-bird spikes and pest control across Johor. Free site inspection.">
 <meta property="og:image" content="https://pestflypro.my/assets/hero-poster.jpg">
 <link rel="icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Saira:wght@600;700;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Saira:wght@600;700;800&family=Public+Sans:wght@400;600;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#07173d;--navy2:#0f2453;--orange:#e2702a;--orange-d:#c85c1a;--sand:#d6cfa6;
   --bg:#f3f5f9;--ink:#0c1a36;--muted:#4b5872;--line:#d6dce8;--card:#ffffff;
-  --head:"Saira","Arial Narrow",sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --head:"Saira","Noto Sans SC","Arial Narrow",sans-serif;--body:"Public Sans","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1430;--ink:#eef1f7;--muted:#a9b3c8;--line:#22325a;--card:#0f1d42}}
 :root[data-theme="dark"]{--bg:#0a1430;--ink:#eef1f7;--muted:#a9b3c8;--line:#22325a;--card:#0f1d42}
+html:lang(zh){--head:"Noto Sans SC",sans-serif;--body:"Noto Sans SC",system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -32,20 +33,27 @@ a{color:inherit}
 
 /* header */
 header{background:var(--navy);color:#fff;padding-top:env(safe-area-inset-top,0px);position:sticky;top:0;z-index:10}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4.25rem}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:.75rem;height:4.25rem}
 .logo img{height:3.5rem;width:auto}
-nav{display:flex;gap:1.4rem;align-items:center;font-weight:600;font-size:.95rem}
+.right{display:flex;align-items:center;gap:1.1rem}
+nav{display:flex;gap:1.3rem;align-items:center;font-weight:600;font-size:.95rem}
 nav a{text-decoration:none;color:#dfe4ef}
 nav a:hover{color:#fff}
 .nav-cta{background:var(--orange);color:#fff!important;padding:.5rem .9rem;border-radius:.4rem}
-@media (max-width:720px){nav a:not(.nav-cta){display:none}}
+@media (max-width:860px){nav a:not(.nav-cta){display:none}}
+@media (max-width:420px){.nav-cta{display:none}}
+.lang{display:flex;border:1px solid #3a4c7a;border-radius:.4rem;overflow:hidden}
+.lang button{background:transparent;color:#c9d1e3;border:0;padding:.45rem .6rem;font:600 .85rem var(--body);cursor:pointer;min-width:2.6rem}
+.lang button+button{border-left:1px solid #3a4c7a}
+.lang button[aria-pressed="true"]{background:var(--sand);color:var(--navy)}
 
 /* hero */
 .hero{background:var(--navy);color:#fff;padding:2.5rem 0 3.5rem;overflow:hidden}
 .hero .wrap{display:grid;gap:2.5rem;align-items:center}
 @media (min-width:860px){.hero .wrap{grid-template-columns:1.15fr .85fr}}
 .tag{display:inline-block;background:var(--orange);color:var(--navy);font:800 .95rem var(--head);padding:.3rem .7rem;margin-bottom:1.1rem}
-h1{font:800 clamp(2.3rem,6.2vw,4.1rem)/1 var(--head);letter-spacing:-.01em;margin:0 0 1.1rem;color:var(--sand);text-wrap:balance}
+h1{font:800 clamp(2.3rem,6.2vw,4.1rem)/1.02 var(--head);letter-spacing:-.01em;margin:0 0 1.1rem;color:var(--sand);text-wrap:balance}
+html:lang(zh) h1{line-height:1.2;letter-spacing:.02em;word-break:keep-all}
 .lead{font-size:1.15rem;color:#c9d1e3;max-width:32rem;margin:0 0 1.8rem}
 .btns{display:flex;flex-wrap:wrap;gap:.75rem}
 .btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.35rem;border-radius:.45rem;font-weight:700;text-decoration:none;background:var(--orange);color:#fff;border:2px solid var(--orange)}
@@ -63,12 +71,12 @@ h1{font:800 clamp(2.3rem,6.2vw,4.1rem)/1 var(--head);letter-spacing:-.01em;margi
 
 /* sections */
 section{padding:4rem 0}
-h2{font:800 clamp(1.8rem,4.2vw,2.6rem)/1.05 var(--head);margin:0 0 .75rem;color:var(--ink)}
+h2{font:800 clamp(1.8rem,4.2vw,2.6rem)/1.1 var(--head);margin:0 0 .75rem;color:var(--ink)}
 .intro{color:var(--muted);max-width:40rem;margin:0 0 2rem}
 
 .services{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
 .svc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--orange);padding:1.4rem 1.3rem;border-radius:.35rem}
-.svc h3{font:700 1.35rem/1.15 var(--head);margin:0 0 .45rem}
+.svc h3{font:700 1.35rem/1.2 var(--head);margin:0 0 .45rem}
 .svc p{margin:0;color:var(--muted)}
 .svc ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--muted)}
 
@@ -101,7 +109,7 @@ ol.steps span{color:#c3cbe0}
 .contact .btn{background:var(--navy);border-color:var(--navy)}
 .contact .btn:hover{background:#000;border-color:#000}
 .contact .btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
-.big{font:800 clamp(2rem,7vw,3.4rem)/1 var(--head);margin:0 0 1.4rem;display:block;text-decoration:none}
+.big{font:800 clamp(2rem,7vw,3.4rem)/1 "Saira",var(--head);margin:0 0 1.4rem;display:block;text-decoration:none}
 
 footer{background:var(--navy);color:#9aa6c2;font-size:.9rem;padding:2rem 0 calc(2rem + env(safe-area-inset-bottom,0px))}
 footer .wrap{display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:center}
@@ -115,95 +123,103 @@ footer p{margin:0}
 <body>
 
 <header><div class="wrap">
-  <a class="logo" href="#" aria-label="Pestfly, laman utama"><img src="assets/logo.jpg" alt="Pestfly Pest Control Specialist" width="640" height="395"></a>
-  <nav>
-    <a href="#perkhidmatan">Perkhidmatan</a>
-    <a href="#kerja">Kerja kami</a>
-    <a href="#cara">Cara kerja</a>
-    <a class="nav-cta" href="https://wa.me/60197378564?text=Salam%20Pestfly%2C%20saya%20nak%20minta%20pemeriksaan%20tapak%20percuma.">WhatsApp</a>
-  </nav>
+  <a class="logo" href="#" aria-label="Pestfly"><img src="assets/logo.jpg" alt="Pestfly Pest Control Specialist" width="640" height="395"></a>
+  <div class="right">
+    <nav>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#work" data-i18n="nav_work">Our work</a>
+      <a href="#how" data-i18n="nav_how">How it works</a>
+      <a class="nav-cta wa" href="https://wa.me/60197378564">WhatsApp</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Bahasa / 语言">
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" data-lang="ms" aria-pressed="false" lang="ms">BM</button>
+      <button type="button" data-lang="zh" aria-pressed="false" lang="zh">中文</button>
+    </div>
+  </div>
 </div></header>
 
 <main>
 <div class="hero"><div class="wrap">
   <div>
-    <span class="tag">Pemeriksaan tapak percuma</span>
-    <h1>Pakar kalis burung &amp; kawalan perosak di Johor</h1>
-    <p class="lead">Kami pasang jaring burung dan pancang anti-burung di bumbung, siling dan struktur bangunan supaya burung tidak bersarang lagi. Kami juga uruskan lipas, tikus, anai-anai dan nyamuk.</p>
+    <span class="tag" data-i18n="tag">Free site inspection</span>
+    <h1 data-i18n="h1">Bird proofing &amp; pest control specialist in Johor</h1>
+    <p class="lead" data-i18n="lead">We install bird netting and anti-bird spikes on roofs, ceilings and building structures so birds stop nesting for good. We also handle cockroaches, rats, termites and mosquitoes.</p>
     <div class="btns">
-      <a class="btn" href="https://wa.me/60197378564?text=Salam%20Pestfly%2C%20saya%20nak%20minta%20pemeriksaan%20tapak%20percuma.">
+      <a class="btn wa" href="https://wa.me/60197378564">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
         WhatsApp 019-737 8564</a>
-      <a class="btn ghost" href="tel:+60197378564">Telefon kami</a>
+      <a class="btn ghost" href="tel:+60197378564" data-i18n="btn_call">Call us</a>
     </div>
     <ul class="facts">
-      <li><b>Seluruh Johor</b></li>
-      <li>Kilang, PKS &amp; rumah</li>
+      <li><b data-i18n="fact1">Across Johor</b></li>
+      <li data-i18n="fact2">Factories, SMEs &amp; homes</li>
       <li>SSM <b>PG0575080-W</b></li>
     </ul>
   </div>
   <div class="reel">
-    <video id="reel" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Video kerja pemasangan jaring burung dan pancang anti-burung oleh Pestfly"></video>
+    <video id="reel" src="assets/hero.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="metadata" data-i18n-aria="video_label" aria-label="Video of Pestfly installing bird netting and anti-bird spikes"></video>
     <button class="sound" id="sound" type="button" aria-pressed="false">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path id="w" d="m22 9-6 6m0-6 6 6"/></svg>
-      <span>Hidupkan bunyi</span>
+      <span id="soundtxt">Turn sound on</span>
     </button>
   </div>
 </div></div>
 
-<section id="perkhidmatan"><div class="wrap">
-  <h2>Perkhidmatan kami</h2>
-  <p class="intro">Najis burung merosakkan bangunan dan menjejaskan kebersihan, terutama di kilang makanan. Kami halang burung dari punca, bukan sekadar membersihkan kesannya.</p>
+<section id="services"><div class="wrap">
+  <h2 data-i18n="svc_h">Our services</h2>
+  <p class="intro" data-i18n="svc_intro">Bird droppings damage buildings and hurt hygiene, especially in food plants. We stop birds at the source instead of just cleaning up after them.</p>
   <div class="services">
-    <div class="svc"><h3>Jaring burung</h3><p>Jaring dipasang kemas di bawah bumbung, siling dan rangka besi. Tahan lama dan hampir tidak kelihatan dari bawah.</p></div>
-    <div class="svc"><h3>Pancang anti-burung</h3><p>Dipasang pada palang, lampu, papan tanda dan lekuk dinding supaya burung tiada tempat untuk hinggap atau bersarang.</p></div>
-    <div class="svc"><h3>Kawalan perosak</h3><p>Rawatan dan pencegahan untuk premis dan rumah:</p><ul><li>Lipas dan semut</li><li>Tikus</li><li>Anai-anai</li><li>Nyamuk</li></ul></div>
+    <div class="svc"><h3 data-i18n="svc1_h">Bird netting</h3><p data-i18n="svc1_p">Neatly installed under roofs, ceilings and steel frames. Long-lasting and barely visible from below.</p></div>
+    <div class="svc"><h3 data-i18n="svc2_h">Anti-bird spikes</h3><p data-i18n="svc2_p">Fitted on beams, lights, signboards and wall ledges so birds have nowhere to perch or nest.</p></div>
+    <div class="svc"><h3 data-i18n="svc3_h">Pest control</h3><p data-i18n="svc3_p">Treatment and prevention for premises and homes:</p>
+      <ul><li data-i18n="p1">Cockroaches and ants</li><li data-i18n="p2">Rats</li><li data-i18n="p3">Termites</li><li data-i18n="p4">Mosquitoes</li></ul></div>
   </div>
 </div></section>
 
-<section id="kerja" style="padding-top:0"><div class="wrap">
-  <h2>Kerja kami di Johor</h2>
-  <p class="intro">Gambar sebenar dari projek pemasangan jaring burung di gudang dan kawasan pemunggahan.</p>
+<section id="work" style="padding-top:0"><div class="wrap">
+  <h2 data-i18n="work_h">Our work in Johor</h2>
+  <p class="intro" data-i18n="work_intro">Real photos from bird netting projects at warehouses and loading bays.</p>
   <div class="gallery">
-    <figure><img src="assets/kerja-1.jpg" alt="Juruteknik Pestfly di atas lif memasang jaring burung di bawah bumbung gudang" loading="lazy" width="900" height="1200"><figcaption>Pemasangan di bawah bumbung gudang</figcaption></figure>
-    <figure><img src="assets/kerja-2.jpg" alt="Jaring burung terpasang rapi di bawah lampu siling" loading="lazy" width="1200" height="904"><figcaption>Jaring kemas di sekeliling lampu</figcaption></figure>
-    <figure><img src="assets/kerja-3.jpg" alt="Juruteknik di atas lif gunting memasang jaring di kawasan pemunggahan" loading="lazy" width="904" height="1200"><figcaption>Kawasan pemunggahan barang</figcaption></figure>
-    <figure><img src="assets/kerja-4.jpg" alt="Lorong gudang selepas jaring burung dipasang" loading="lazy" width="1200" height="900"><figcaption>Lorong gudang selepas siap</figcaption></figure>
+    <figure><img src="assets/kerja-1.jpg" data-i18n-alt="cap1" alt="Installation under a warehouse roof" loading="lazy" width="900" height="1200"><figcaption data-i18n="cap1">Installation under a warehouse roof</figcaption></figure>
+    <figure><img src="assets/kerja-2.jpg" data-i18n-alt="cap2" alt="Neat netting around ceiling lights" loading="lazy" width="1200" height="904"><figcaption data-i18n="cap2">Neat netting around ceiling lights</figcaption></figure>
+    <figure><img src="assets/kerja-3.jpg" data-i18n-alt="cap3" alt="Loading bay area" loading="lazy" width="904" height="1200"><figcaption data-i18n="cap3">Loading bay area</figcaption></figure>
+    <figure><img src="assets/kerja-4.jpg" data-i18n-alt="cap4" alt="Warehouse aisle after completion" loading="lazy" width="1200" height="900"><figcaption data-i18n="cap4">Warehouse aisle after completion</figcaption></figure>
   </div>
 </div></section>
 
-<section id="cara" class="band"><div class="wrap">
-  <h2>Cara kami bekerja</h2>
-  <p class="intro">Dari pemeriksaan hingga siap, kami beri harga yang jelas sebelum kerja bermula.</p>
+<section id="how" class="band"><div class="wrap">
+  <h2 data-i18n="how_h">How we work</h2>
+  <p class="intro" data-i18n="how_intro">From inspection to completion, you get a clear price before any work starts.</p>
   <ol class="steps">
-    <li><b>Hubungi kami</b><span>WhatsApp gambar kawasan bermasalah dan lokasi premis anda.</span></li>
-    <li><b>Pemeriksaan tapak percuma</b><span>Kami datang, kenal pasti laluan dan tempat burung atau perosak bersarang.</span></li>
-    <li><b>Sebut harga</b><span>Cadangan kerja dan harga bertulis, tanpa caj tersembunyi.</span></li>
-    <li><b>Pemasangan</b><span>Kerja dijalankan ikut jadual operasi anda, dengan prosedur keselamatan kerja di tempat tinggi.</span></li>
+    <li><b data-i18n="s1h">Contact us</b><span data-i18n="s1p">WhatsApp photos of the problem area and your location.</span></li>
+    <li><b data-i18n="s2h">Free site inspection</b><span data-i18n="s2p">We visit and find where birds or pests are getting in and nesting.</span></li>
+    <li><b data-i18n="s3h">Quotation</b><span data-i18n="s3p">A written proposal and price, with no hidden charges.</span></li>
+    <li><b data-i18n="s4h">Installation</b><span data-i18n="s4p">Done around your operating hours, following safe work-at-height procedures.</span></li>
   </ol>
 </div></section>
 
 <section><div class="wrap who">
   <div>
-    <h2>Siapa yang kami bantu</h2>
-    <p class="intro">Premis kecil atau besar, di mana-mana daerah di Johor.</p>
+    <h2 data-i18n="who_h">Who we help</h2>
+    <p class="intro" data-i18n="who_intro">Small or large premises, in any district of Johor.</p>
     <ul class="chips">
-      <li>Kilang</li><li>Kilang makanan</li><li>Gudang &amp; logistik</li><li>PKS &amp; kedai</li><li>Pejabat</li><li>Rumah kediaman</li>
+      <li data-i18n="c1">Factories</li><li data-i18n="c2">Food plants</li><li data-i18n="c3">Warehouses &amp; logistics</li><li data-i18n="c4">SMEs &amp; shops</li><li data-i18n="c5">Offices</li><li data-i18n="c6">Homes</li>
     </ul>
   </div>
   <div>
-    <h2>Keselamatan dahulu</h2>
-    <p class="note"><b>Kerja di tempat tinggi ikut prosedur.</b> Juruteknik kami memakai topi keselamatan, abah-abah badan dan menggunakan lif kerja yang sesuai, supaya operasi premis anda berjalan seperti biasa.</p>
+    <h2 data-i18n="safe_h">Safety first</h2>
+    <p class="note" data-i18n="safe_p"><b>Work at height, done by the book.</b> Our technicians wear helmets and full-body harnesses and use the right work lifts, so your operations carry on as usual.</p>
   </div>
 </div></section>
 
-<section id="hubungi" class="contact"><div class="wrap">
-  <h2>Minta pemeriksaan tapak percuma</h2>
-  <p>Hantar gambar dan lokasi premis anda melalui WhatsApp. Kami akan aturkan masa untuk datang memeriksa.</p>
+<section id="contact" class="contact"><div class="wrap">
+  <h2 data-i18n="cta_h">Request a free site inspection</h2>
+  <p data-i18n="cta_p">Send photos and your location on WhatsApp. We'll arrange a time to come and inspect.</p>
   <a class="big" href="tel:+60197378564">019-737 8564</a>
   <div class="btns">
-    <a class="btn" href="https://wa.me/60197378564?text=Salam%20Pestfly%2C%20saya%20nak%20minta%20pemeriksaan%20tapak%20percuma.">WhatsApp kami</a>
-    <a class="btn ghost" href="tel:+60197378564">Telefon sekarang</a>
+    <a class="btn wa" href="https://wa.me/60197378564" data-i18n="cta_wa">WhatsApp us</a>
+    <a class="btn ghost" href="tel:+60197378564" data-i18n="cta_call">Call now</a>
   </div>
 </div></section>
 </main>
@@ -212,27 +228,114 @@ footer p{margin:0}
   <img src="assets/logo.jpg" alt="Pestfly" width="640" height="395" loading="lazy">
   <div>
     <p>Pestfly (PG0575080-W)</p>
-    <p>Beroperasi di seluruh Johor</p>
-    <p>© 2026 Pestfly. Hak cipta terpelihara.</p>
+    <p data-i18n="foot_area">Operating across Johor</p>
+    <p data-i18n="foot_c">© 2026 Pestfly. All rights reserved.</p>
   </div>
 </div></footer>
 
-<a class="wa-float" href="https://wa.me/60197378564?text=Salam%20Pestfly%2C%20saya%20nak%20minta%20pemeriksaan%20tapak%20percuma." aria-label="WhatsApp Pestfly">
+<a class="wa-float wa" href="https://wa.me/60197378564" aria-label="WhatsApp Pestfly">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.9-4.6-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2Z"/></svg>
 </a>
 
 <script>
 (function(){
-  var v=document.getElementById('reel'),b=document.getElementById('sound');
-  if(!v||!b)return;
-  var w=document.getElementById('w'),t=b.querySelector('span');
+  var T={
+    ms:{
+      _title:"Pestfly – Pakar Kalis Burung & Kawalan Perosak Johor",
+      _wa:"Salam Pestfly, saya nak minta pemeriksaan tapak percuma.",
+      sound_on:"Hidupkan bunyi",sound_off:"Matikan bunyi",
+      video_label:"Video kerja pemasangan jaring burung dan pancang anti-burung oleh Pestfly",
+      nav_services:"Perkhidmatan",nav_work:"Kerja kami",nav_how:"Cara kerja",
+      tag:"Pemeriksaan tapak percuma",
+      h1:"Pakar kalis burung &amp; kawalan perosak di Johor",
+      lead:"Kami pasang jaring burung dan pancang anti-burung di bumbung, siling dan struktur bangunan supaya burung tidak bersarang lagi. Kami juga uruskan lipas, tikus, anai-anai dan nyamuk.",
+      btn_call:"Telefon kami",fact1:"Seluruh Johor",fact2:"Kilang, PKS &amp; rumah",
+      svc_h:"Perkhidmatan kami",
+      svc_intro:"Najis burung merosakkan bangunan dan menjejaskan kebersihan, terutama di kilang makanan. Kami halang burung dari punca, bukan sekadar membersihkan kesannya.",
+      svc1_h:"Jaring burung",svc1_p:"Jaring dipasang kemas di bawah bumbung, siling dan rangka besi. Tahan lama dan hampir tidak kelihatan dari bawah.",
+      svc2_h:"Pancang anti-burung",svc2_p:"Dipasang pada palang, lampu, papan tanda dan lekuk dinding supaya burung tiada tempat untuk hinggap atau bersarang.",
+      svc3_h:"Kawalan perosak",svc3_p:"Rawatan dan pencegahan untuk premis dan rumah:",
+      p1:"Lipas dan semut",p2:"Tikus",p3:"Anai-anai",p4:"Nyamuk",
+      work_h:"Kerja kami di Johor",work_intro:"Gambar sebenar dari projek pemasangan jaring burung di gudang dan kawasan pemunggahan.",
+      cap1:"Pemasangan di bawah bumbung gudang",cap2:"Jaring kemas di sekeliling lampu",cap3:"Kawasan pemunggahan barang",cap4:"Lorong gudang selepas siap",
+      how_h:"Cara kami bekerja",how_intro:"Dari pemeriksaan hingga siap, kami beri harga yang jelas sebelum kerja bermula.",
+      s1h:"Hubungi kami",s1p:"WhatsApp gambar kawasan bermasalah dan lokasi premis anda.",
+      s2h:"Pemeriksaan tapak percuma",s2p:"Kami datang, kenal pasti laluan dan tempat burung atau perosak bersarang.",
+      s3h:"Sebut harga",s3p:"Cadangan kerja dan harga bertulis, tanpa caj tersembunyi.",
+      s4h:"Pemasangan",s4p:"Kerja dijalankan ikut jadual operasi anda, dengan prosedur keselamatan kerja di tempat tinggi.",
+      who_h:"Siapa yang kami bantu",who_intro:"Premis kecil atau besar, di mana-mana daerah di Johor.",
+      c1:"Kilang",c2:"Kilang makanan",c3:"Gudang &amp; logistik",c4:"PKS &amp; kedai",c5:"Pejabat",c6:"Rumah kediaman",
+      safe_h:"Keselamatan dahulu",
+      safe_p:"<b>Kerja di tempat tinggi ikut prosedur.</b> Juruteknik kami memakai topi keselamatan, abah-abah badan dan menggunakan lif kerja yang sesuai, supaya operasi premis anda berjalan seperti biasa.",
+      cta_h:"Minta pemeriksaan tapak percuma",cta_p:"Hantar gambar dan lokasi premis anda melalui WhatsApp. Kami akan aturkan masa untuk datang memeriksa.",
+      cta_wa:"WhatsApp kami",cta_call:"Telefon sekarang",
+      foot_area:"Beroperasi di seluruh Johor",foot_c:"© 2026 Pestfly. Hak cipta terpelihara."
+    },
+    zh:{
+      _title:"Pestfly – 柔佛防鸟及害虫防治专家",
+      _wa:"您好 Pestfly，我想预约免费现场勘察。",
+      sound_on:"开启声音",sound_off:"关闭声音",
+      video_label:"Pestfly 安装防鸟网和防鸟刺的施工视频",
+      nav_services:"服务项目",nav_work:"工程案例",nav_how:"服务流程",
+      tag:"免费现场勘察",
+      h1:"柔佛<wbr>防鸟及<wbr>害虫防治专家",
+      lead:"我们在屋顶、天花板和建筑结构安装防鸟网和防鸟刺，彻底阻止鸟类筑巢。我们也处理蟑螂、老鼠、白蚁和蚊子。",
+      btn_call:"致电我们",fact1:"全柔佛州服务",fact2:"工厂、中小企业及住宅",
+      svc_h:"服务项目",
+      svc_intro:"鸟粪会损坏建筑并影响卫生，对食品厂尤其严重。我们从源头阻止鸟类，而不只是清理后果。",
+      svc1_h:"防鸟网",svc1_p:"整齐安装在屋顶、天花板及钢架下方，耐用且从下方几乎看不见。",
+      svc2_h:"防鸟刺",svc2_p:"安装在横梁、灯具、招牌和墙沿，让鸟类无处栖息或筑巢。",
+      svc3_h:"害虫防治",svc3_p:"为商业场所及住宅提供处理与预防：",
+      p1:"蟑螂和蚂蚁",p2:"老鼠",p3:"白蚁",p4:"蚊子",
+      work_h:"我们在柔佛的工程",work_intro:"仓库及装卸区防鸟网工程的实拍照片。",
+      cap1:"仓库屋顶下安装",cap2:"灯具周围整齐的防鸟网",cap3:"装卸区",cap4:"完工后的仓库通道",
+      how_h:"服务流程",how_intro:"从勘察到完工，开工前报价清楚透明。",
+      s1h:"联系我们",s1p:"通过 WhatsApp 发送问题区域的照片和地点。",
+      s2h:"免费现场勘察",s2p:"我们上门检查，找出鸟类或害虫的进入点和筑巢处。",
+      s3h:"报价",s3p:"提供书面方案和价格，没有隐藏收费。",
+      s4h:"安装",s4p:"配合您的营运时间施工，严格遵守高空作业安全程序。",
+      who_h:"服务对象",who_intro:"无论场所大小，柔佛各县均可服务。",
+      c1:"工厂",c2:"食品厂",c3:"仓库及物流",c4:"中小企业及商店",c5:"办公室",c6:"住宅",
+      safe_h:"安全第一",
+      safe_p:"<b>高空作业严格遵守程序。</b>我们的技术人员佩戴安全帽和全身安全带，并使用合适的升降设备，不影响您的日常运作。",
+      cta_h:"预约免费现场勘察",cta_p:"通过 WhatsApp 发送照片和地点，我们会安排时间上门勘察。",
+      cta_wa:"WhatsApp 联系我们",cta_call:"立即致电",
+      foot_area:"服务范围：全柔佛州",foot_c:"© 2026 Pestfly 版权所有。"
+    }
+  };
+  var EN={_title:document.title,_wa:"Hi Pestfly, I'd like to request a free site inspection.",sound_on:"Turn sound on",sound_off:"Turn sound off"};
+  document.querySelectorAll('[data-i18n]').forEach(function(el){EN[el.dataset.i18n]=el.innerHTML;});
+  document.querySelectorAll('[data-i18n-aria]').forEach(function(el){EN[el.dataset.i18nAria]=el.getAttribute('aria-label');});
+  var cur='en';
+  function t(k){return (cur!=='en'&&T[cur][k])||EN[k];}
+  var v=document.getElementById('reel'),sb=document.getElementById('sound'),st=document.getElementById('soundtxt'),w=document.getElementById('w');
+  function soundLabel(){st.textContent=t(v.muted?'sound_on':'sound_off');}
+  function setLang(l){
+    if(l!=='en'&&!T[l])l='en';
+    cur=l;
+    document.documentElement.lang=l==='zh'?'zh-Hans':l;
+    document.title=t('_title');
+    document.querySelectorAll('[data-i18n]').forEach(function(el){el.innerHTML=t(el.dataset.i18n);});
+    document.querySelectorAll('[data-i18n-alt]').forEach(function(el){el.alt=t(el.dataset.i18nAlt).replace(/<[^>]+>/g,'');});
+    document.querySelectorAll('[data-i18n-aria]').forEach(function(el){el.setAttribute('aria-label',t(el.dataset.i18nAria));});
+    var wa='https://wa.me/60197378564?text='+encodeURIComponent(t('_wa'));
+    document.querySelectorAll('a.wa').forEach(function(a){a.href=wa;});
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.lang===l));});
+    soundLabel();
+    try{localStorage.setItem('pestfly-lang',l);}catch(e){}
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang);});});
+  var start='en';
+  try{start=new URLSearchParams(location.search).get('lang')||localStorage.getItem('pestfly-lang')||'en';}catch(e){}
+  setLang(start);
+
   if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();v.controls=true;}
-  b.addEventListener('click',function(){
+  sb.addEventListener('click',function(){
     v.muted=!v.muted;
     if(!v.muted){v.play();}
-    b.setAttribute('aria-pressed',String(!v.muted));
-    t.textContent=v.muted?'Hidupkan bunyi':'Matikan bunyi';
+    sb.setAttribute('aria-pressed',String(!v.muted));
     w.setAttribute('d',v.muted?'m22 9-6 6m0-6 6 6':'M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14');
+    soundLabel();
   });
 })();
 </script>
