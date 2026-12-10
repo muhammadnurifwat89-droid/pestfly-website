@@ -8,9 +8,9 @@
 <meta name="theme-color" content="#07173d">
 <meta property="og:title" content="Pestfly – Bird Proofing Specialist, Johor">
 <meta property="og:description" content="Bird netting, anti-bird spikes and pest control across Johor. Free site inspection.">
-<meta property="og:image" content="https://pestflypro.my/assets/s-net.jpg">
+<meta property="og:image" content="https://pestflypro.my/assets/hero-poster.jpg">
 <link rel="icon" href="assets/icon.png">
-<link rel="preload" as="image" href="assets/s-net.jpg">
+<link rel="preload" as="image" href="assets/l-emblem.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Saira:wght@300;400;600;700;800&family=Public+Sans:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;700;900&display=swap" rel="stylesheet">
 <style>
@@ -52,52 +52,39 @@ nav a:hover{color:#fff}
 .lang button+button{border-left:1px solid rgba(214,207,166,.45)}
 .lang button[aria-pressed="true"]{background:var(--sand);color:var(--navy)}
 
-/* ===== immersive story ===== */
+/* ===== 3D logo intro ===== */
 .story{position:relative;background:var(--navy)}
-.stage{position:relative}
-.scene{position:relative;height:100vh;height:100svh;overflow:hidden;color:#fff;background:var(--navy)}
-.scene .bg{position:absolute;inset:0;background-size:cover;background-position:center;will-change:transform}
-.scene .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,23,61,.35) 0%,rgba(7,23,61,.1) 35%,rgba(7,23,61,.85) 100%)}
-.scene .txt{position:absolute;left:0;right:0;bottom:12svh;padding:0 1.25rem;max-width:68rem;margin:0 auto}
-@media (min-width:640px){.scene .txt{padding:0 2.5rem;bottom:14svh}}
-.big-t{font:300 clamp(2rem,6.4vw,4.6rem)/1.05 var(--head);letter-spacing:.06em;text-transform:uppercase;margin:0 0 1rem;max-width:15ch;color:#f4f1e4;text-wrap:balance}
-html:lang(zh-Hans) .big-t{letter-spacing:.12em;font-weight:400;line-height:1.25;word-break:keep-all}
-.small-t{font-size:clamp(1rem,2.2vw,1.25rem);color:#d6dbe8;max-width:34rem;margin:0}
-.ln{will-change:opacity,transform,filter}
-
-/* intro scene */
-.s0{display:grid;place-items:center;text-align:center}
-.s0 .bg{filter:blur(6px) brightness(.35) saturate(.7)}
-.s0 .center{position:relative;padding:0 1.25rem}
-.s0 img{width:min(80vw,30rem);margin:0 auto 1.5rem}
+.stage{position:relative;height:100vh;height:100svh;overflow:hidden;color:#fff;display:grid;place-items:center;
+  background:radial-gradient(60% 50% at 50% 42%,#1a3370 0%,#0b1d4a 45%,#050f2a 100%)}
+.stage::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 80% at 50% 110%,rgba(226,112,42,.18),transparent 60%)}
+.intro3d{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 1.25rem;gap:2.2rem}
+.view{perspective:1100px;perspective-origin:50% 40%}
+.obj{position:relative;width:min(84vw,34rem);aspect-ratio:720/428;transform-style:preserve-3d;will-change:transform;
+  transform:rotateX(var(--rx,6deg)) rotateY(var(--ry,-18deg)) scale(var(--s,1))}
+.ly{position:absolute;inset:0;transform-style:preserve-3d}
+.ly img.face,.sheen{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.ly img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:visible;-webkit-user-drag:none;user-select:none;pointer-events:none}
+.sheen{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;
+  -webkit-mask-size:100% 100%;mask-size:100% 100%;
+  background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 45%,transparent 60%);
+  background-size:250% 100%;background-position:var(--sh,50%) 0}
+.floor{position:absolute;left:50%;bottom:-14%;width:70%;height:14%;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(0,0,0,.55),transparent);filter:blur(6px)}
 .s0 h1{font:400 clamp(.8rem,1.8vw,1rem)/1.6 var(--head);letter-spacing:.32em;text-transform:uppercase;color:var(--sand);margin:0 auto;max-width:34rem}
 html:lang(zh-Hans) .s0 h1{letter-spacing:.3em}
-.hint{position:absolute;left:50%;bottom:calc(2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);font:400 .75rem var(--head);letter-spacing:.3em;text-transform:uppercase;color:#aeb8cf;display:flex;flex-direction:column;align-items:center;gap:.6rem}
+.hint{position:absolute;left:50%;bottom:calc(2rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);font:400 .75rem var(--head);letter-spacing:.3em;text-transform:uppercase;color:#aeb8cf;display:flex;flex-direction:column;align-items:center;gap:.6rem;z-index:1}
 .hint::after{content:"";width:1px;height:2.6rem;background:linear-gradient(#aeb8cf,transparent)}
 @media (prefers-reduced-motion:no-preference){
   .hint::after{animation:drip 2s ease-in-out infinite}
-  .immersive .s0 .center{animation:rise 1.6s cubic-bezier(.2,.7,.2,1) both}
+  .immersive .intro3d{animation:rise 1.8s cubic-bezier(.2,.7,.2,1) both}
 }
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-@keyframes rise{from{opacity:0;filter:blur(14px);transform:scale(1.06)}to{opacity:1;filter:none;transform:none}}
-
-.s4 .btns{margin-top:1.6rem}
-.mist{display:none}
+@keyframes rise{from{opacity:0;filter:blur(14px);transform:scale(.92)}to{opacity:1;filter:none;transform:none}}
 .bar{display:none}
-
-/* only when scroll animation is on */
-.immersive .story{height:600vh;height:600svh}
-.immersive .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
-.immersive .scene{position:absolute;inset:0;opacity:0}
-.immersive .scene.s0{opacity:1}
-.immersive .scene:not(.s0) .ln{opacity:0}
-.immersive .mist{display:block;position:absolute;inset:-20%;pointer-events:none;opacity:0;z-index:5;
-  background:
-   radial-gradient(40% 35% at 30% 40%,rgba(233,236,242,.95),transparent 70%),
-   radial-gradient(45% 40% at 70% 55%,rgba(220,225,235,.9),transparent 70%),
-   radial-gradient(60% 50% at 50% 50%,rgba(200,208,222,.8),transparent 75%);
-  filter:blur(30px)}
-.immersive .bar{display:block;position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--orange);transform-origin:left;transform:scaleX(0);z-index:6}
+.immersive .story{height:230vh;height:230svh}
+.immersive .stage{position:sticky;top:0}
+.immersive .bar{display:block;position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--orange);transform-origin:left;transform:scaleX(0);z-index:2}
 
 /* buttons */
 .btns{display:flex;flex-wrap:wrap;gap:.75rem}
@@ -190,57 +177,18 @@ footer p{margin:0}
 
 <main>
 <div class="story" id="story">
-  <div class="stage">
-    <div class="scene s0" data-from="1.15" data-to="1.3">
-      <div class="bg" style="background-image:url(assets/s-net.jpg)"></div>
-      <div class="center ln">
-        <img src="assets/logo.png" alt="Pestfly">
-        <h1 data-i18n="h1">Bird proofing &amp; pest control specialist in Johor</h1>
-      </div>
-      <div class="hint ln" data-i18n="hint">Scroll</div>
-    </div>
-
-    <div class="scene s1" data-from="1" data-to="1.35">
-      <div class="bg" style="background-image:url(assets/s-corridor.jpg)"></div>
-      <div class="shade"></div>
-      <div class="txt">
-        <p class="big-t ln" data-i18n="s1a">Birds nesting in your roof?</p>
-        <p class="small-t ln" data-i18n="s1b">Droppings damage buildings and put hygiene at risk.</p>
-      </div>
-    </div>
-
-    <div class="scene s2" data-from="1.4" data-to="1.05">
-      <div class="bg" style="background-image:url(assets/s-net.jpg)"></div>
-      <div class="shade"></div>
-      <div class="txt">
-        <p class="big-t ln" data-i18n="s2a">We seal it off.</p>
-        <p class="small-t ln" data-i18n="s2b">Bird netting fitted neatly under roofs and steel frames. Built to last.</p>
-      </div>
-    </div>
-
-    <div class="scene s3" data-from="1.08" data-to="1.3" data-pan="1">
-      <div class="bg" style="background-image:url(assets/s-lift.jpg);background-position:center 30%"></div>
-      <div class="shade"></div>
-      <div class="txt">
-        <p class="big-t ln" data-i18n="s3a">Work at height, done safely.</p>
-        <p class="small-t ln" data-i18n="s3b">Trained crews, full-body harnesses and the right lifts for every site.</p>
-      </div>
-    </div>
-
-    <div class="scene s4" data-from="1.25" data-to="1.05">
-      <div class="bg" style="background-image:url(assets/s-roof.jpg);filter:brightness(.6)"></div>
-      <div class="shade"></div>
-      <div class="txt">
-        <p class="big-t ln" data-i18n="s4a">Free site inspection across Johor.</p>
-        <p class="small-t ln" data-i18n="s4b">Factories, food plants, warehouses and homes.</p>
-        <div class="btns ln">
-          <a class="btn wa" href="https://wa.me/60197378564">WhatsApp 019-737 8564</a>
-          <a class="btn ghost" href="tel:+60197378564" data-i18n="btn_call">Call us</a>
+  <div class="stage s0">
+    <div class="intro3d" id="intro3d">
+      <div class="view">
+        <div class="obj" id="obj" role="img" aria-label="Pestfly">
+          <div class="floor"></div>
+          <div class="ly" data-src="assets/l-emblem" data-z="0" data-depth="16"></div>
+          <div class="ly" data-src="assets/l-word" data-z="30" data-depth="12"></div>
         </div>
       </div>
+      <h1 class="ln" data-i18n="h1">Bird proofing &amp; pest control specialist in Johor</h1>
     </div>
-
-    <div class="mist" id="mist"></div>
+    <div class="hint" data-i18n="hint">Scroll</div>
     <div class="bar" id="bar"></div>
   </div>
 </div>
@@ -353,10 +301,6 @@ footer p{margin:0}
       video_label:"Video kerja pemasangan jaring burung dan pancang anti-burung oleh Pestfly",
       nav_services:"Perkhidmatan",nav_work:"Kerja kami",nav_how:"Cara kerja",
       hint:"Skrol",
-      s1a:"Burung bersarang di bumbung anda?",s1b:"Najis burung merosakkan bangunan dan menjejaskan kebersihan.",
-      s2a:"Kami tutup laluannya.",s2b:"Jaring burung dipasang kemas di bawah bumbung dan rangka besi. Tahan lama.",
-      s3a:"Kerja di tempat tinggi, dengan selamat.",s3b:"Pasukan terlatih, abah-abah badan dan lif yang sesuai untuk setiap tapak.",
-      s4a:"Pemeriksaan tapak percuma di seluruh Johor.",s4b:"Kilang, kilang makanan, gudang dan rumah.",
       watch_h:"Lihat pasukan kami bekerja",
       tag:"Pemeriksaan tapak percuma",
       h1:"Pakar kalis burung &amp; kawalan perosak di Johor",
@@ -390,10 +334,6 @@ footer p{margin:0}
       video_label:"Pestfly 安装防鸟网和防鸟刺的施工视频",
       nav_services:"服务项目",nav_work:"工程案例",nav_how:"服务流程",
       hint:"向下滑动",
-      s1a:"鸟类在您的<wbr>屋顶筑巢？",s1b:"鸟粪损坏建筑，威胁卫生安全。",
-      s2a:"我们<wbr>彻底封堵。",s2b:"防鸟网整齐安装在屋顶和钢架下方，坚固耐用。",
-      s3a:"高空作业，<wbr>安全第一。",s3b:"专业团队、全身安全带，并为每个现场配备合适的升降设备。",
-      s4a:"全柔佛州<wbr>免费现场勘察。",s4b:"工厂、食品厂、仓库及住宅。",
       watch_h:"观看我们的施工现场",
       tag:"免费现场勘察",
       h1:"柔佛防鸟及害虫防治专家",
@@ -462,55 +402,66 @@ footer p{margin:0}
   });
 })();
 
-/* ---------- immersive scroll story ---------- */
+/* ---------- 3D logo ---------- */
 (function(){
   var root=document.documentElement,header=document.getElementById('top');
-  var story=document.getElementById('story');
-  if(!root.classList.contains('immersive')){header.classList.add('solid');return;}
-  var scenes=[].slice.call(story.querySelectorAll('.scene'));
-  var N=scenes.length,mist=document.getElementById('mist'),bar=document.getElementById('bar');
-  var data=scenes.map(function(s){return{el:s,bg:s.querySelector('.bg'),lines:[].slice.call(s.querySelectorAll('.ln')),from:+s.dataset.from||1,to:+s.dataset.to||1,pan:!!s.dataset.pan};});
+  var story=document.getElementById('story'),obj=document.getElementById('obj'),bar=document.getElementById('bar');
+  var intro=document.getElementById('intro3d');
+  var still=!root.classList.contains('immersive');
+  var STEP=2.2;
+  /* build the extruded layers: dark copies stacked behind a bright front face */
+  [].forEach.call(obj.querySelectorAll('.ly'),function(ly){
+    var src=ly.dataset.src,z=+ly.dataset.z,depth=+ly.dataset.depth;
+    var n=still?Math.min(depth,8):depth;
+    for(var k=n;k>=1;k--){
+      var im=new Image();im.src=src+'-s.png';im.alt='';im.decoding='async';
+      im.style.transform='translateZ('+(z-k*STEP).toFixed(1)+'px)';ly.appendChild(im);
+    }
+    var f=new Image();f.src=src+'.png';f.alt='';f.className='face';f.style.transform='translateZ('+z+'px)';ly.appendChild(f);
+    var sh=document.createElement('div');sh.className='sheen';
+    sh.style.webkitMaskImage=sh.style.maskImage='url('+src+'.png)';
+    sh.style.transform='translateZ('+(z+.6)+'px)';ly.appendChild(sh);
+  });
+  function set(rx,ry,sc){
+    obj.style.setProperty('--rx',rx.toFixed(2)+'deg');
+    obj.style.setProperty('--ry',ry.toFixed(2)+'deg');
+    obj.style.setProperty('--s',sc.toFixed(3));
+    var a=((ry%360)+360)%360;
+    obj.style.setProperty('--sh',(100-((a+60)%360)/360*100).toFixed(1)+'%');
+  }
+  if(still){header.classList.add('solid');set(6,-18,1);return;}
+
+  var px=0,py=0,tx=0,ty=0;
+  addEventListener('pointermove',function(e){
+    if(e.pointerType!=='mouse')return;
+    tx=(e.clientX/innerWidth-.5)*2;ty=(e.clientY/innerHeight-.5)*2;
+  },{passive:true});
+  document.addEventListener('mouseleave',function(){tx=ty=0;});
   function c(x){return x<0?0:x>1?1:x;}
-  function ease(x){return x*x*(3-2*x);}
-  var ticking=false;
-  function render(){
-    ticking=false;
+  var t0=performance.now();
+  function frame(now){
+    var t=(now-t0)/1000;
+    px+=(tx-px)*.06;py+=(ty-py)*.06;
     var top=story.offsetTop,span=story.offsetHeight-innerHeight;
     var p=c((scrollY-top)/span);
-    var f=p*N;                          // 0..N
-    var m=0;
-    data.forEach(function(d,i){
-      var local=f-i;                    // 0..1 while this scene is "current"
-      var fin=i===0?1:ease(c((local+.22)/.22));
-      var fout=i===N-1?1:1-ease(c((local-.78)/.22));
-      var o=Math.min(fin,fout);
-      d.el.style.opacity=o.toFixed(3);
-      d.el.style.visibility=o<.01?'hidden':'visible';
-      if(o>0.001){
-        var k=c((local+.22)/1.22);
-        var s=d.from+(d.to-d.from)*k;
-        var y=d.pan?(-8*k):0;
-        d.bg.style.transform='translate3d(0,'+y+'%,0) scale('+s.toFixed(4)+')';
-        d.lines.forEach(function(l,j){
-          var t=i===0?1:ease(c((local+.04-j*.1)/.2));
-          var out=i===N-1?0:ease(c((local-.66)/.16));
-          var vis=t*(1-out);
-          l.style.opacity=vis.toFixed(3);
-          l.style.transform='translate3d(0,'+((1-t)*28-out*20).toFixed(1)+'px,0)';
-          l.style.filter=vis>.98?'none':'blur('+((1-vis)*10).toFixed(1)+'px)';
-        });
-      }
-      if(i>0){m=Math.max(m,1-Math.abs(local)/.2);}
-    });
-    mist.style.opacity=(c(m)*.8).toFixed(3);
-    mist.style.transform='translate3d('+(Math.sin(f*2)*4).toFixed(2)+'%,0,0) scale('+(1+c(m)*.15).toFixed(3)+')';
+    var e=p*p*(3-2*p);
+    var ry=Math.sin(t*.55)*16+px*22+e*58-12;
+    var rx=6+Math.sin(t*.4)*4-py*12+e*22;
+    var sc=1-e*.12;
+    set(rx,ry,sc);
+    intro.style.opacity=(1-c((p-.7)/.3)).toFixed(3);
+    var h1=intro.querySelector('h1');
+    h1.style.opacity=(1-c(p/.35)).toFixed(3);
     bar.style.transform='scaleX('+p.toFixed(4)+')';
     header.classList.toggle('solid',scrollY>top+span+innerHeight-80);
+    if(scrollY<top+span+innerHeight)requestAnimationFrame(frame);else{running=false;}
   }
-  function req(){if(!ticking){ticking=true;requestAnimationFrame(render);}}
-  addEventListener('scroll',req,{passive:true});
-  addEventListener('resize',req);
-  render();
+  var running=true;requestAnimationFrame(frame);
+  addEventListener('scroll',function(){
+    var top=story.offsetTop,span=story.offsetHeight-innerHeight;
+    header.classList.toggle('solid',scrollY>top+span+innerHeight-80);
+    if(!running&&scrollY<top+span+innerHeight){running=true;requestAnimationFrame(frame);}
+  },{passive:true});
 })();
 </script>
 </body>
